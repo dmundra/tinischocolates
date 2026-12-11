@@ -44,6 +44,8 @@
         "drupal/drupal_cms_starter": "^1.2",
         "drupal/entity_embed": "^1.7",
         "drupal/gemini_provider": "^1.0@beta",
+        "drupal/jquery_ui": "^1.8",
+        "drupal/jquery_ui_resizable": "^2.1",
         "drupal/media_gallery": "^3.2",
         "drupal/media_library_bulk_upload": "^1.0",
         "drupal/project_browser": "@beta",
