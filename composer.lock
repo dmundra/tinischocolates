@@ -621,16 +621,16 @@
         },
         {
             "name": "composer/class-map-generator",
-            "version": "1.9.1",
+            "version": "1.9.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/class-map-generator.git",
-                "reference": "9369ec81fa9c31e5e971966898dda6007bb58a0a"
+                "reference": "f94b5ff2f0f70221317dbd375fee6462b179893d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/class-map-generator/zipball/9369ec81fa9c31e5e971966898dda6007bb58a0a",
-                "reference": "9369ec81fa9c31e5e971966898dda6007bb58a0a",
+                "url": "https://api.github.com/repos/composer/class-map-generator/zipball/f94b5ff2f0f70221317dbd375fee6462b179893d",
+                "reference": "f94b5ff2f0f70221317dbd375fee6462b179893d",
                 "shasum": ""
             },
             "require": {
@@ -674,7 +674,7 @@
             ],
             "support": {
                 "issues": "https://github.com/composer/class-map-generator/issues",
-                "source": "https://github.com/composer/class-map-generator/tree/1.9.1"
+                "source": "https://github.com/composer/class-map-generator/tree/1.9.2"
             },
             "funding": [
                 {
@@ -686,8 +686,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-14T10:38:23+00:00",
-            "published-time": "2026-12-14T10:50:02+00:00"
+            "time": "2026-12-20T13:29:42+00:00",
+            "published-time": "2026-12-20T13:31:14+00:00"
         },
         {
             "name": "composer/composer",
@@ -2491,30 +2491,31 @@
         },
         {
             "name": "drupal/ai",
-            "version": "1.5.4",
+            "version": "1.6.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/ai.git",
-                "reference": "1.5.4"
+                "reference": "1.6.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/ai-1.5.4.zip",
-                "reference": "1.5.4",
-                "shasum": "3a13e3cef32a7ad3eef53caae9ad1e8ddedebeb1"
+                "url": "https://ftp.drupal.org/files/projects/ai-1.6.0.zip",
+                "reference": "1.6.0",
+                "shasum": "30c311878ebfb75e6781bb34b34abd4d7028d33e"
             },
             "require": {
+                "drupal/ai_ckeditor": "^1.4",
                 "drupal/ai_content_suggestions": "^1.5",
                 "drupal/ai_logging": "^1.3",
                 "drupal/ai_translate": "^1.3",
                 "drupal/ai_validations": "^1.3",
-                "drupal/core": "^10.5 || ^11.2",
+                "drupal/core": "^11.4 || ^12",
                 "drupal/field_widget_actions": "^1.4",
-                "drupal/key": "^1.18",
+                "drupal/key": "^1.23",
                 "league/commonmark": "^2.8",
                 "league/html-to-markdown": "^5.2.3",
                 "openai-php/client": ">=v0.10.1",
-                "yethee/tiktoken": "^0.5.1"
+                "yethee/tiktoken": "^1.1.1"
             },
             "conflict": {
                 "drupal/tool": "<1.0.0-beta9"
@@ -2536,7 +2537,8 @@
                 "drupal/test_helpers": "^1.5",
                 "drupal/token": "^1.14",
                 "drupal/tool": "^1.0@beta",
-                "drush/drush": "^12|^13"
+                "drupal/toolbar": "^2.0",
+                "drush/drush": "^13 || ^14"
             },
             "suggest": {
                 "drupal/markdownify": "When installed, the ai.html_to_markdown_converter service delegates to markdownify's HTML to Markdown converter, reusing its plugins and settings."
@@ -2544,8 +2546,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "1.5.4",
-                    "datestamp": "1797434719",
+                    "version": "1.6.0",
+                    "datestamp": "1797870984",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -2643,7 +2645,7 @@
                 }
             ],
             "description": "AI module for Drupal",
-            "homepage": "https://www.drupal.org/project/ai",
+            "homepage": "https://classic.drupal.org/project/ai",
             "keywords": [
                 "Actively maintained",
                 "Automation"
@@ -2651,7 +2653,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/ai"
             },
-            "published-time": "2026-12-16T15:21:57+00:00"
+            "published-time": "2026-12-21T15:54:30+00:00"
         },
         {
             "name": "drupal/ai_agents",
@@ -2739,6 +2741,68 @@
                 "source": "https://git.drupalcode.org/project/ai_agents"
             },
             "published-time": "2026-12-03T13:45:54+00:00"
+        },
+        {
+            "name": "drupal/ai_ckeditor",
+            "version": "1.4.4",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/ai_ckeditor.git",
+                "reference": "1.4.4"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/ai_ckeditor-1.4.4.zip",
+                "reference": "1.4.4",
+                "shasum": "7d1680833fad5d5949673e66960e463c3a13d6a9"
+            },
+            "require": {
+                "drupal/ai": "^1.4",
+                "drupal/core": "^10.4 || ^11"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "1.4.4",
+                    "datestamp": "1793203282",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "a.dmitriiev",
+                    "homepage": "https://www.drupal.org/user/3235287"
+                },
+                {
+                    "name": "kevinquillen",
+                    "homepage": "https://www.drupal.org/user/317279"
+                },
+                {
+                    "name": "marcus_johansson",
+                    "homepage": "https://www.drupal.org/user/385947"
+                },
+                {
+                    "name": "wouters_f",
+                    "homepage": "https://www.drupal.org/user/721548"
+                }
+            ],
+            "description": "Adds a plugin for CKEditor 5 to let editors prompt AI for text generation purposes.",
+            "homepage": "https://www.drupal.org/project/ai_ckeditor",
+            "keywords": [
+                "Actively maintained"
+            ],
+            "support": {
+                "source": "https://git.drupalcode.org/project/ai_ckeditor",
+                "issues": "https://www.drupal.org/project/issues/ai_ckeditor"
+            },
+            "published-time": "2026-10-28T12:53:30+00:00"
         },
         {
             "name": "drupal/ai_content_suggestions",
@@ -3703,17 +3767,17 @@
         },
         {
             "name": "drupal/better_exposed_filters",
-            "version": "8.0.1",
+            "version": "8.0.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/better_exposed_filters.git",
-                "reference": "8.0.1"
+                "reference": "8.0.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/better_exposed_filters-8.0.1.zip",
-                "reference": "8.0.1",
-                "shasum": "35a3b5e119e53f69fa22b24dcfc6a5c6fb9f66bf"
+                "url": "https://ftp.drupal.org/files/projects/better_exposed_filters-8.0.2.zip",
+                "reference": "8.0.2",
+                "shasum": "64e057be127c75d43ff17a17334ddb79839e0766"
             },
             "require": {
                 "drupal/core": "^11.4 || ^12",
@@ -3722,8 +3786,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.0.1",
-                    "datestamp": "1797031035",
+                    "version": "8.0.2",
+                    "datestamp": "1797886573",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -3782,7 +3846,7 @@
                 "source": "https://git.drupalcode.org/project/better_exposed_filters",
                 "issues": "https://www.drupal.org/project/issues/better_exposed_filters"
             },
-            "published-time": "2026-12-11T23:16:55+00:00"
+            "published-time": "2026-12-21T20:55:53+00:00"
         },
         {
             "name": "drupal/bpmn_io",
@@ -5076,16 +5140,16 @@
         },
         {
             "name": "drupal/drupal_cms_accessibility_tools",
-            "version": "2.3.1",
+            "version": "2.3.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/drupal_cms_accessibility_tools.git",
-                "reference": "0cd109a810f0d40458d8c3b28bff93e8958cc7ed"
+                "reference": "267ce5035075328b5ba662bc20a1dfcf70f6f36f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_accessibility_tools/repository/archive.zip?sha=0cd109a810f0d40458d8c3b28bff93e8958cc7ed",
-                "reference": "0cd109a810f0d40458d8c3b28bff93e8958cc7ed",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_accessibility_tools/repository/archive.zip?sha=267ce5035075328b5ba662bc20a1dfcf70f6f36f",
+                "reference": "267ce5035075328b5ba662bc20a1dfcf70f6f36f",
                 "shasum": ""
             },
             "require": {
@@ -5099,10 +5163,10 @@
             ],
             "description": "Adds automated checks to help ensure content conforms to web accessibility guidelines.",
             "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_accessibility_tools/-/tree/2.3.1"
+                "source": "https://git.drupalcode.org/project/drupal_cms_accessibility_tools/-/tree/2.3.2"
             },
-            "time": "2026-12-15T08:18:59+00:00",
-            "published-time": "2026-12-15T13:40:29+00:00"
+            "time": "2026-12-21T09:43:50+00:00",
+            "published-time": "2026-12-21T15:12:02+00:00"
         },
         {
             "name": "drupal/drupal_cms_admin_ui",
@@ -5140,16 +5204,16 @@
         },
         {
             "name": "drupal/drupal_cms_ai",
-            "version": "2.3.1",
+            "version": "2.3.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/drupal_cms_ai.git",
-                "reference": "1f125ad7c22b7febb40f84646d273edec9f91986"
+                "reference": "54cc6f332ab4d4a82e4aa330811375fe98d3f936"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_ai/repository/archive.zip?sha=1f125ad7c22b7febb40f84646d273edec9f91986",
-                "reference": "1f125ad7c22b7febb40f84646d273edec9f91986",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_ai/repository/archive.zip?sha=54cc6f332ab4d4a82e4aa330811375fe98d3f936",
+                "reference": "54cc6f332ab4d4a82e4aa330811375fe98d3f936",
                 "shasum": ""
             },
             "require": {
@@ -5177,10 +5241,10 @@
             ],
             "description": "Adds integration with AI services, such as alt text generation and a chat bot to assist with site building. You can choose from several providers: amazee.ai, OpenAI or Anthropic.",
             "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_ai/-/tree/2.3.1"
+                "source": "https://git.drupalcode.org/project/drupal_cms_ai/-/tree/2.3.2"
             },
-            "time": "2026-12-15T08:18:59+00:00",
-            "published-time": "2026-12-15T13:40:32+00:00"
+            "time": "2026-12-21T09:43:50+00:00",
+            "published-time": "2026-12-21T15:11:56+00:00"
         },
         {
             "name": "drupal/drupal_cms_anti_spam",
@@ -5365,16 +5429,16 @@
         },
         {
             "name": "drupal/drupal_cms_forms",
-            "version": "2.3.1",
+            "version": "2.3.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/drupal_cms_forms.git",
-                "reference": "475cb1058bb32a00ad2131ca87a9c4d00c63125d"
+                "reference": "bbfe8e3dbdbb40a54277055545fef976d342b598"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_forms/repository/archive.zip?sha=475cb1058bb32a00ad2131ca87a9c4d00c63125d",
-                "reference": "475cb1058bb32a00ad2131ca87a9c4d00c63125d",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_forms/repository/archive.zip?sha=bbfe8e3dbdbb40a54277055545fef976d342b598",
+                "reference": "bbfe8e3dbdbb40a54277055545fef976d342b598",
                 "shasum": ""
             },
             "require": {
@@ -5393,23 +5457,23 @@
             ],
             "description": "Adds a simple contact form, and tools for building forms, with protection against spam and abuse.",
             "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_forms/-/tree/2.3.1"
+                "source": "https://git.drupalcode.org/project/drupal_cms_forms/-/tree/2.3.2"
             },
-            "time": "2026-12-15T08:18:59+00:00",
-            "published-time": "2026-12-15T13:40:40+00:00"
+            "time": "2026-12-21T09:43:50+00:00",
+            "published-time": "2026-12-21T15:12:01+00:00"
         },
         {
             "name": "drupal/drupal_cms_google_analytics",
-            "version": "2.3.1",
+            "version": "2.3.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/drupal_cms_google_analytics.git",
-                "reference": "1b86a413fb0301a8a425c8cb0b9d2341390982b2"
+                "reference": "3a9436509631aa0e4f6c74357a53d2c355c26fdd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_google_analytics/repository/archive.zip?sha=1b86a413fb0301a8a425c8cb0b9d2341390982b2",
-                "reference": "1b86a413fb0301a8a425c8cb0b9d2341390982b2",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_google_analytics/repository/archive.zip?sha=3a9436509631aa0e4f6c74357a53d2c355c26fdd",
+                "reference": "3a9436509631aa0e4f6c74357a53d2c355c26fdd",
                 "shasum": ""
             },
             "require": {
@@ -5427,10 +5491,10 @@
             ],
             "description": "Adds tracking of website traffic using Google Analytics and Google Tag Manager. Requires a Google Tag Manager ID.",
             "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_google_analytics/-/tree/2.3.1"
+                "source": "https://git.drupalcode.org/project/drupal_cms_google_analytics/-/tree/2.3.2"
             },
-            "time": "2026-12-15T08:18:59+00:00",
-            "published-time": "2026-12-15T13:40:42+00:00"
+            "time": "2026-12-21T09:43:50+00:00",
+            "published-time": "2026-12-21T15:11:53+00:00"
         },
         {
             "name": "drupal/drupal_cms_helper",
@@ -5476,7 +5540,7 @@
                 }
             ],
             "description": "Provides functionality for Drupal CMS that is not yet in Drupal core or dependencies.",
-            "homepage": "https://www.drupal.org/project/drupal_cms_helper",
+            "homepage": "https://classic.drupal.org/project/drupal_cms_helper",
             "keywords": [
                 "Actively maintained"
             ],
@@ -6044,7 +6108,7 @@
             "extra": {
                 "drupal": {
                     "version": "4.0.0",
-                    "datestamp": "1796666935",
+                    "datestamp": "1798051083",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -6229,7 +6293,7 @@
                 }
             ],
             "description": "A theme for sending HTML emails",
-            "homepage": "https://www.drupal.org/project/easy_email_theme",
+            "homepage": "https://classic.drupal.org/project/easy_email_theme",
             "keywords": [
                 "Actively maintained"
             ],
@@ -6443,7 +6507,7 @@
                 }
             ],
             "description": "Event, Conditions, Actions - powerful, versatile, and user-friendly rules engine for Drupal",
-            "homepage": "https://www.drupal.org/project/eca",
+            "homepage": "https://classic.drupal.org/project/eca",
             "keywords": [
                 "Access control",
                 "Actively maintained"
@@ -6492,7 +6556,7 @@
                 }
             ],
             "description": "Common functionality for all BPMN based modeller implementations.",
-            "homepage": "https://www.drupal.org/project/eca",
+            "homepage": "https://classic.drupal.org/project/eca",
             "keywords": [
                 "Access control",
                 "Actively maintained"
@@ -6539,7 +6603,7 @@
                 }
             ],
             "description": "Provides a user interface for managing ECA models.",
-            "homepage": "https://www.drupal.org/project/eca",
+            "homepage": "https://classic.drupal.org/project/eca",
             "keywords": [
                 "Access control",
                 "Actively maintained"
@@ -6551,17 +6615,17 @@
         },
         {
             "name": "drupal/editoria11y",
-            "version": "3.0.16",
+            "version": "3.0.17",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/editoria11y.git",
-                "reference": "3.0.16"
+                "reference": "3.0.17"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/editoria11y-3.0.16.zip",
-                "reference": "3.0.16",
-                "shasum": "98a589fece07eb6c94d65bcbe67e1bf86c855b17"
+                "url": "https://ftp.drupal.org/files/projects/editoria11y-3.0.17.zip",
+                "reference": "3.0.17",
+                "shasum": "63245dabc38bfbd133e6f6a93af4e833d1224043"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11 || ^12"
@@ -6580,8 +6644,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.0.16",
-                    "datestamp": "1797532742",
+                    "version": "3.0.17",
+                    "datestamp": "1797966685",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -6624,7 +6688,7 @@
                 "source": "https://git.drupalcode.org/project/editoria11y",
                 "issues": "https://drupal.org/project/issues/editoria11y"
             },
-            "published-time": "2026-12-17T18:38:40+00:00"
+            "published-time": "2026-12-22T19:11:05+00:00"
         },
         {
             "name": "drupal/embed",
@@ -6925,7 +6989,7 @@
                 }
             ],
             "description": "Provides the field_group module.",
-            "homepage": "https://www.drupal.org/project/field_group",
+            "homepage": "https://classic.drupal.org/project/field_group",
             "keywords": [
                 "Content editing experience",
                 "Minimally maintained"
@@ -7258,6 +7322,10 @@
             ],
             "authors": [
                 {
+                    "name": "davituri",
+                    "homepage": "https://www.drupal.org/user/253245"
+                },
+                {
                     "name": "jibla",
                     "homepage": "https://www.drupal.org/user/1013184"
                 },
@@ -7267,7 +7335,7 @@
                 }
             ],
             "description": "Gemini provider for AI module.",
-            "homepage": "https://www.drupal.org/project/gemini_provider",
+            "homepage": "https://classic.drupal.org/project/gemini_provider",
             "keywords": [
                 "Actively maintained",
                 "Integrations"
@@ -7448,27 +7516,29 @@
         },
         {
             "name": "drupal/gin",
-            "version": "5.0.16",
+            "version": "5.0.18",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/gin.git",
-                "reference": "5.0.16"
+                "reference": "5.0.18"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/gin-5.0.16.zip",
-                "reference": "5.0.16",
-                "shasum": "e6f6d582ccab1f3a5012afcd0a673a1ddaa67312"
+                "url": "https://ftp.drupal.org/files/projects/gin-5.0.18.zip",
+                "reference": "5.0.18",
+                "shasum": "1ac62c6d6048f0fd33452b5aec5e6c4520ff037c"
             },
             "require": {
-                "drupal/core": "^11.2",
-                "drupal/gin_toolbar": "^3.0"
+                "drupal/core": "^11.2"
+            },
+            "suggest": {
+                "drupal/gin_toolbar": "Only for sites that still use core's deprecated Toolbar module: Gin styling for the toolbar on pages rendered by a front-end theme other than Gin."
             },
             "type": "drupal-theme",
             "extra": {
                 "drupal": {
-                    "version": "5.0.16",
-                    "datestamp": "1791998634",
+                    "version": "5.0.18",
+                    "datestamp": "1798018547",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -7498,7 +7568,7 @@
             "description": "For a better Admin and Content Editor Experience.",
             "homepage": "https://www.drupal.org/project/gin",
             "keywords": [
-                "Actively maintained"
+                "Minimally maintained"
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/gin",
@@ -7514,72 +7584,7 @@
                     "url": "https://paypal.me/saschaeggi"
                 }
             ],
-            "published-time": "2026-10-14T15:17:27+00:00"
-        },
-        {
-            "name": "drupal/gin_toolbar",
-            "version": "3.0.3",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/gin_toolbar.git",
-                "reference": "3.0.3"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/gin_toolbar-3.0.3.zip",
-                "reference": "3.0.3",
-                "shasum": "ee766c18f50de9ab6f616a7543bccde67abfd2cd"
-            },
-            "require": {
-                "drupal/core": "^11.2"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "3.0.3",
-                    "datestamp": "1768553642",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0+"
-            ],
-            "authors": [
-                {
-                    "name": "Sascha Eggenberger (saschaeggi)",
-                    "homepage": "https://www.drupal.org/u/saschaeggi",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "saschaeggi",
-                    "homepage": "https://www.drupal.org/user/1999056"
-                }
-            ],
-            "description": "Gin Toolbar for Frontend use",
-            "homepage": "https://www.drupal.org/project/gin_toolbar",
-            "keywords": [
-                "Administration tools",
-                "Drupal"
-            ],
-            "support": {
-                "source": "http://cgit.drupalcode.org/gin_toolbar",
-                "issues": "https://www.drupal.org/project/issues/gin_toolbar"
-            },
-            "funding": [
-                {
-                    "type": "github",
-                    "url": "https://github.com/sponsors/saschaeggi"
-                },
-                {
-                    "type": "other",
-                    "url": "https://paypal.me/saschaeggi"
-                }
-            ],
-            "published-time": "2026-01-16T08:53:56+00:00"
+            "published-time": "2026-12-23T09:35:27+00:00"
         },
         {
             "name": "drupal/google_tag",
@@ -7983,26 +7988,31 @@
         },
         {
             "name": "drupal/linkit",
-            "version": "7.0.19",
+            "version": "7.1.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/linkit.git",
-                "reference": "7.0.19"
+                "reference": "7.1.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/linkit-7.0.19.zip",
-                "reference": "7.0.19",
-                "shasum": "9fe84b73562a8d25f2a2f70bd75cbf9c848c9e4f"
+                "url": "https://ftp.drupal.org/files/projects/linkit-7.1.0.zip",
+                "reference": "7.1.0",
+                "shasum": "d83c56d11c327378d8eafc784698c864a24ddce9"
             },
             "require": {
-                "drupal/core": "^10.2 || ^11 || ^12"
+                "drupal/core": "^10.2 || ^11 || ^12",
+                "symfony/css-selector": "^6.4 || ^7 || ^8"
+            },
+            "require-dev": {
+                "drupal/pathologic": "^2.0",
+                "drupal/redirect": "^1.10"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "7.0.19",
-                    "datestamp": "1795209476",
+                    "version": "7.1.0",
+                    "datestamp": "1797631833",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -8047,7 +8057,7 @@
                 "source": "http://cgit.drupalcode.org/linkit",
                 "issues": "http://drupal.org/project/linkit"
             },
-            "published-time": "2026-11-20T21:17:35+00:00"
+            "published-time": "2026-12-18T22:10:11+00:00"
         },
         {
             "name": "drupal/login_emailusername",
@@ -8318,17 +8328,17 @@
         },
         {
             "name": "drupal/menu_link_attributes",
-            "version": "1.13.0",
+            "version": "1.14.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/menu_link_attributes.git",
-                "reference": "8.x-1.13"
+                "reference": "8.x-1.14"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/menu_link_attributes-8.x-1.13.zip",
-                "reference": "8.x-1.13",
-                "shasum": "16626617791841f2525916f42bfeaae9f5cefcb5"
+                "url": "https://ftp.drupal.org/files/projects/menu_link_attributes-8.x-1.14.zip",
+                "reference": "8.x-1.14",
+                "shasum": "9c934ec33ce5cb450c364e850f855543f7f1742a"
             },
             "require": {
                 "drupal/core": "^10 || ^11 || ^12"
@@ -8336,8 +8346,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-1.13",
-                    "datestamp": "1796899945",
+                    "version": "8.x-1.14",
+                    "datestamp": "1797949010",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -8380,7 +8390,7 @@
                 "source": "http://cgit.drupalcode.org/menu_link_attributes",
                 "issues": "http://drupal.org/project/issues/menu_link_attributes"
             },
-            "published-time": "2026-12-10T10:52:04+00:00"
+            "published-time": "2026-12-22T14:15:59+00:00"
         },
         {
             "name": "drupal/metatag",
@@ -8509,7 +8519,7 @@
                 }
             ],
             "description": "Provides an API for modules to use modelers like BPMN.iO",
-            "homepage": "https://www.drupal.org/project/modeler_api",
+            "homepage": "https://classic.drupal.org/project/modeler_api",
             "keywords": [
                 "Actively maintained",
                 "Developer tools"
@@ -8627,17 +8637,17 @@
         },
         {
             "name": "drupal/photoswipe",
-            "version": "5.0.15",
+            "version": "5.0.16",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/photoswipe.git",
-                "reference": "5.0.15"
+                "reference": "5.0.16"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/photoswipe-5.0.15.zip",
-                "reference": "5.0.15",
-                "shasum": "a9dd479d240fc83c722cd0c3fb5da936503f183f"
+                "url": "https://ftp.drupal.org/files/projects/photoswipe-5.0.16.zip",
+                "reference": "5.0.16",
+                "shasum": "dc335b0de726f9b1484f73fb8a288500305f8502"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11"
@@ -8656,8 +8666,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "5.0.15",
-                    "datestamp": "1795105384",
+                    "version": "5.0.16",
+                    "datestamp": "1797954409",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -8707,7 +8717,7 @@
                 "source": "http://cgit.drupalcode.org/photoswipe",
                 "issues": "https://www.drupal.org/project/issues/photoswipe"
             },
-            "published-time": "2026-11-19T16:22:43+00:00"
+            "published-time": "2026-12-22T15:46:28+00:00"
         },
         {
             "name": "drupal/project_browser",
@@ -10224,22 +10234,23 @@
         },
         {
             "name": "drupal/trash",
-            "version": "3.1.4",
+            "version": "3.1.5",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/trash.git",
-                "reference": "3.1.4"
+                "reference": "3.1.5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/trash-3.1.4.zip",
-                "reference": "3.1.4",
-                "shasum": "227c7c370f19a1039b228e3a795af345c150af4c"
+                "url": "https://ftp.drupal.org/files/projects/trash-3.1.5.zip",
+                "reference": "3.1.5",
+                "shasum": "369b55f7609c019d9c037cc8586a186d8574a5bc"
             },
             "require": {
                 "drupal/core": "^11.3.3 | ^12"
             },
             "conflict": {
+                "drupal/search_api": "<1.39",
                 "drupal/wse": "<3.0.0-alpha6",
                 "drush/drush": "<12.5.1"
             },
@@ -10257,8 +10268,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.1.4",
-                    "datestamp": "1796408586",
+                    "version": "3.1.5",
+                    "datestamp": "1797971588",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -10284,7 +10295,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/trash"
             },
-            "published-time": "2026-12-04T18:22:46+00:00"
+            "published-time": "2026-12-22T20:32:47+00:00"
         },
         {
             "name": "drupal/webform",
@@ -11711,16 +11722,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.14",
+            "version": "2.11.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "c71371e7c54f5b3c2b935d729ed0f61f3a74ea39"
+                "reference": "40183ae4b7f5c89f504adce530d2f3925faff961"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/c71371e7c54f5b3c2b935d729ed0f61f3a74ea39",
-                "reference": "c71371e7c54f5b3c2b935d729ed0f61f3a74ea39",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/40183ae4b7f5c89f504adce530d2f3925faff961",
+                "reference": "40183ae4b7f5c89f504adce530d2f3925faff961",
                 "shasum": ""
             },
             "require": {
@@ -11757,7 +11768,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "2.11-dev"
+                    "dev-main": "2.12-dev"
                 }
             },
             "autoload": {
@@ -11810,8 +11821,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-17T13:36:52+00:00",
-            "published-time": "2026-12-17T13:42:52+00:00"
+            "time": "2026-12-24T17:52:04+00:00",
+            "published-time": "2026-12-24T17:59:10+00:00"
         },
         {
             "name": "league/config",
@@ -11981,16 +11992,16 @@
         },
         {
             "name": "league/html-to-markdown",
-            "version": "5.2.5",
+            "version": "5.2.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/html-to-markdown.git",
-                "reference": "28f003794669dd58997a480e569422f499342b0e"
+                "reference": "447070ed7dbd13349f13288a859ac634b4304f4e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/28f003794669dd58997a480e569422f499342b0e",
-                "reference": "28f003794669dd58997a480e569422f499342b0e",
+                "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/447070ed7dbd13349f13288a859ac634b4304f4e",
+                "reference": "447070ed7dbd13349f13288a859ac634b4304f4e",
                 "shasum": ""
             },
             "require": {
@@ -12047,7 +12058,7 @@
             ],
             "support": {
                 "issues": "https://github.com/thephpleague/html-to-markdown/issues",
-                "source": "https://github.com/thephpleague/html-to-markdown/tree/5.2.5"
+                "source": "https://github.com/thephpleague/html-to-markdown/tree/5.2.7"
             },
             "funding": [
                 {
@@ -12063,8 +12074,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-16T12:23:52+00:00",
-            "published-time": "2026-12-16T12:24:58+00:00"
+            "time": "2026-12-22T02:39:05+00:00",
+            "published-time": "2026-12-22T02:41:03+00:00"
         },
         {
             "name": "marc-mabe/php-enum",
@@ -12211,16 +12222,16 @@
         },
         {
             "name": "mck89/peast",
-            "version": "v1.18.3",
+            "version": "v1.18.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mck89/peast.git",
-                "reference": "53b82702c25d709b4d51d10709412e090f6eb878"
+                "reference": "2fd11feda82a8ba9af6fb5723f1da1c3f5792eac"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mck89/peast/zipball/53b82702c25d709b4d51d10709412e090f6eb878",
-                "reference": "53b82702c25d709b4d51d10709412e090f6eb878",
+                "url": "https://api.github.com/repos/mck89/peast/zipball/2fd11feda82a8ba9af6fb5723f1da1c3f5792eac",
+                "reference": "2fd11feda82a8ba9af6fb5723f1da1c3f5792eac",
                 "shasum": ""
             },
             "require": {
@@ -12234,7 +12245,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.18.3-dev"
+                    "dev-master": "1.18.4-dev"
                 }
             },
             "autoload": {
@@ -12255,10 +12266,10 @@
             "description": "Peast is PHP library that generates AST for JavaScript code",
             "support": {
                 "issues": "https://github.com/mck89/peast/issues",
-                "source": "https://github.com/mck89/peast/tree/v1.18.3"
+                "source": "https://github.com/mck89/peast/tree/v1.18.4"
             },
-            "time": "2026-11-25T12:29:06+00:00",
-            "published-time": "2026-11-25T12:30:02+00:00"
+            "time": "2026-12-18T07:27:59+00:00",
+            "published-time": "2026-12-18T07:30:04+00:00"
         },
         {
             "name": "mtownsend/xml-to-array",
@@ -12805,16 +12816,16 @@
         },
         {
             "name": "paragonie/sodium_compat",
-            "version": "v2.6.4",
+            "version": "v2.6.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/paragonie/sodium_compat.git",
-                "reference": "0b278f69276d2bbcdabb0733420c5a2ecf0a45e1"
+                "reference": "06c7a9a2c9e7e00ddbb62163b295b63902e23cc9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/paragonie/sodium_compat/zipball/0b278f69276d2bbcdabb0733420c5a2ecf0a45e1",
-                "reference": "0b278f69276d2bbcdabb0733420c5a2ecf0a45e1",
+                "url": "https://api.github.com/repos/paragonie/sodium_compat/zipball/06c7a9a2c9e7e00ddbb62163b295b63902e23cc9",
+                "reference": "06c7a9a2c9e7e00ddbb62163b295b63902e23cc9",
                 "shasum": ""
             },
             "require": {
@@ -12896,10 +12907,10 @@
             ],
             "support": {
                 "issues": "https://github.com/paragonie/sodium_compat/issues",
-                "source": "https://github.com/paragonie/sodium_compat/tree/v2.6.4"
+                "source": "https://github.com/paragonie/sodium_compat/tree/v2.6.5"
             },
-            "time": "2026-12-09T17:18:34+00:00",
-            "published-time": "2026-12-09T18:27:11+00:00"
+            "time": "2026-12-18T14:49:34+00:00",
+            "published-time": "2026-12-18T14:51:33+00:00"
         },
         {
             "name": "pear/archive_tar",
@@ -13026,16 +13037,16 @@
         },
         {
             "name": "pear/pear-core-minimal",
-            "version": "v1.10.18",
+            "version": "v1.10.19",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pear/pear-core-minimal.git",
-                "reference": "c7b55789d01de0ce090d289b73f1bbd6a2f113b1"
+                "reference": "76a4e650ca610b042ecfee523ef51390db89c0ca"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pear/pear-core-minimal/zipball/c7b55789d01de0ce090d289b73f1bbd6a2f113b1",
-                "reference": "c7b55789d01de0ce090d289b73f1bbd6a2f113b1",
+                "url": "https://api.github.com/repos/pear/pear-core-minimal/zipball/76a4e650ca610b042ecfee523ef51390db89c0ca",
+                "reference": "76a4e650ca610b042ecfee523ef51390db89c0ca",
                 "shasum": ""
             },
             "require": {
@@ -13064,6 +13075,11 @@
                     "name": "Christian Weiske",
                     "email": "cweiske@php.net",
                     "role": "Lead"
+                },
+                {
+                    "name": "Chuck Burgess",
+                    "email": "ashnazg@php.net",
+                    "role": "Lead"
                 }
             ],
             "description": "Minimal set of PEAR core files to be used as composer dependency",
@@ -13071,8 +13087,8 @@
                 "issues": "http://pear.php.net/bugs/search.php?cmd=display&package_name[]=PEAR",
                 "source": "https://github.com/pear/pear-core-minimal"
             },
-            "time": "2025-12-14T20:37:07+00:00",
-            "published-time": "2026-01-25T18:45:15+00:00"
+            "time": "2026-12-21T16:40:37+00:00",
+            "published-time": "2026-12-21T16:48:05+00:00"
         },
         {
             "name": "pear/pear_exception",
@@ -13242,20 +13258,20 @@
         },
         {
             "name": "php-http/discovery",
-            "version": "1.21.0",
+            "version": "1.22.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-http/discovery.git",
-                "reference": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
+                "reference": "8fdd81fe05de32d28b33391771124a6080f6b8ce"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-http/discovery/zipball/ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
-                "reference": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
+                "url": "https://api.github.com/repos/php-http/discovery/zipball/8fdd81fe05de32d28b33391771124a6080f6b8ce",
+                "reference": "8fdd81fe05de32d28b33391771124a6080f6b8ce",
                 "shasum": ""
             },
             "require": {
-                "composer-plugin-api": "^1.0|^2.0",
+                "composer-plugin-api": "^1.0 || ^2.2",
                 "php": "^7.1 || ^8.0"
             },
             "conflict": {
@@ -13270,11 +13286,9 @@
                 "psr/http-message-implementation": "*"
             },
             "require-dev": {
-                "composer/composer": "^1.0.2|^2.0",
+                "composer/composer": "^2.2.27",
                 "php-http/httplug": "^1.0 || ^2.0",
                 "php-http/message-factory": "^1.0",
-                "phpspec/phpspec": "^5.1 || ^6.1 || ^7.3 || ^8.0",
-                "sebastian/comparator": "^3.0.5 || ^4.0.8",
                 "symfony/phpunit-bridge": "^6.4.4 || ^7.0.1 || ^8.0"
             },
             "type": "composer-plugin",
@@ -13314,10 +13328,10 @@
             ],
             "support": {
                 "issues": "https://github.com/php-http/discovery/issues",
-                "source": "https://github.com/php-http/discovery/tree/1.21.0"
+                "source": "https://github.com/php-http/discovery/tree/1.22.0"
             },
-            "time": "2026-11-29T13:21:59+00:00",
-            "published-time": "2026-11-29T13:22:22+00:00"
+            "time": "2026-12-22T15:19:57+00:00",
+            "published-time": "2026-12-22T15:21:17+00:00"
         },
         {
             "name": "php-http/guzzle7-adapter",
@@ -14388,24 +14402,24 @@
         },
         {
             "name": "sebastian/diff",
-            "version": "7.0.1",
+            "version": "7.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/diff.git",
-                "reference": "cd4cabe39f8a4e8ee6818ba99f10a05561ea4ad6"
+                "reference": "2897a16cdd5695154e21d0d7dc7d39d2b153e094"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/diff/zipball/cd4cabe39f8a4e8ee6818ba99f10a05561ea4ad6",
-                "reference": "cd4cabe39f8a4e8ee6818ba99f10a05561ea4ad6",
+                "url": "https://api.github.com/repos/sebastianbergmann/diff/zipball/2897a16cdd5695154e21d0d7dc7d39d2b153e094",
+                "reference": "2897a16cdd5695154e21d0d7dc7d39d2b153e094",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.33",
-                "symfony/process": "^7.4.17"
+                "phpunit/phpunit": "^12.5.50",
+                "symfony/process": "^7.4.27"
             },
             "type": "library",
             "extra": {
@@ -14443,7 +14457,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/diff/issues",
                 "security": "https://github.com/sebastianbergmann/diff/security/policy",
-                "source": "https://github.com/sebastianbergmann/diff/tree/7.0.1"
+                "source": "https://github.com/sebastianbergmann/diff/tree/7.0.2"
             },
             "funding": [
                 {
@@ -14457,27 +14471,23 @@
                 {
                     "url": "https://thanks.dev/u/gh/sebastianbergmann",
                     "type": "thanks_dev"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/sebastian/diff",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-08-25T15:35:54+00:00",
-            "published-time": "2026-08-25T15:37:16+00:00"
+            "time": "2026-12-20T10:14:51+00:00",
+            "published-time": "2026-12-20T10:15:53+00:00"
         },
         {
             "name": "seld/jsonlint",
-            "version": "1.12.4",
+            "version": "1.12.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Seldaek/jsonlint.git",
-                "reference": "3a4a635a6a98b3283d818f7b91105a33d7d5c5fe"
+                "reference": "b0fa44dc0a7e03f4ed8617a679ab3690ee0088f5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Seldaek/jsonlint/zipball/3a4a635a6a98b3283d818f7b91105a33d7d5c5fe",
-                "reference": "3a4a635a6a98b3283d818f7b91105a33d7d5c5fe",
+                "url": "https://api.github.com/repos/Seldaek/jsonlint/zipball/b0fa44dc0a7e03f4ed8617a679ab3690ee0088f5",
+                "reference": "b0fa44dc0a7e03f4ed8617a679ab3690ee0088f5",
                 "shasum": ""
             },
             "require": {
@@ -14516,7 +14526,7 @@
             ],
             "support": {
                 "issues": "https://github.com/Seldaek/jsonlint/issues",
-                "source": "https://github.com/Seldaek/jsonlint/tree/1.12.4"
+                "source": "https://github.com/Seldaek/jsonlint/tree/1.12.5"
             },
             "funding": [
                 {
@@ -14524,8 +14534,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-15T21:46:30+00:00",
-            "published-time": "2026-12-15T21:47:08+00:00"
+            "time": "2026-12-20T12:47:55+00:00",
+            "published-time": "2026-12-20T12:52:03+00:00"
         },
         {
             "name": "seld/phar-utils",
@@ -18396,16 +18406,16 @@
         },
         {
             "name": "twig/html-extra",
-            "version": "v3.31.1",
+            "version": "v3.32.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/html-extra.git",
-                "reference": "e25770102c1447ba769fedb76552864a7c82d900"
+                "reference": "1831727b582e0e12f4bf57dd81a80735c8d887df"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/html-extra/zipball/e25770102c1447ba769fedb76552864a7c82d900",
-                "reference": "e25770102c1447ba769fedb76552864a7c82d900",
+                "url": "https://api.github.com/repos/twigphp/html-extra/zipball/1831727b582e0e12f4bf57dd81a80735c8d887df",
+                "reference": "1831727b582e0e12f4bf57dd81a80735c8d887df",
                 "shasum": ""
             },
             "require": {
@@ -18448,7 +18458,7 @@
                 "twig"
             ],
             "support": {
-                "source": "https://github.com/twigphp/html-extra/tree/v3.31.1"
+                "source": "https://github.com/twigphp/html-extra/tree/v3.32.0"
             },
             "funding": [
                 {
@@ -18460,21 +18470,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-24T11:48:58+00:00",
-            "published-time": "2026-11-24T12:48:56+00:00"
+            "time": "2026-12-06T22:05:29+00:00",
+            "published-time": "2026-12-19T18:44:05+00:00"
         },
         {
             "name": "twig/twig",
-            "version": "v3.31.1",
+            "version": "v3.32.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/Twig.git",
-                "reference": "6f6ec372231b53d1d564567a78beb8844cafa132"
+                "reference": "8e37d923b298a6a82023b741ec49db46bf443689"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/Twig/zipball/6f6ec372231b53d1d564567a78beb8844cafa132",
-                "reference": "6f6ec372231b53d1d564567a78beb8844cafa132",
+                "url": "https://api.github.com/repos/twigphp/Twig/zipball/8e37d923b298a6a82023b741ec49db46bf443689",
+                "reference": "8e37d923b298a6a82023b741ec49db46bf443689",
                 "shasum": ""
             },
             "require": {
@@ -18529,7 +18539,7 @@
             ],
             "support": {
                 "issues": "https://github.com/twigphp/Twig/issues",
-                "source": "https://github.com/twigphp/Twig/tree/v3.31.1"
+                "source": "https://github.com/twigphp/Twig/tree/v3.32.1"
             },
             "funding": [
                 {
@@ -18541,8 +18551,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-24T12:48:40+00:00",
-            "published-time": "2026-11-24T12:48:53+00:00"
+            "time": "2026-12-21T07:59:46+00:00",
+            "published-time": "2026-12-21T08:00:16+00:00"
         },
         {
             "name": "willdurand/geocoder",
@@ -18609,16 +18619,16 @@
         },
         {
             "name": "yethee/tiktoken",
-            "version": "0.5.1",
+            "version": "1.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yethee/tiktoken-php.git",
-                "reference": "94a4ac18ab505198f5a0955948ab29ce659c1697"
+                "reference": "e7ab1881470e4d4f10c27f2d451fb29732e9e3fa"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yethee/tiktoken-php/zipball/94a4ac18ab505198f5a0955948ab29ce659c1697",
-                "reference": "94a4ac18ab505198f5a0955948ab29ce659c1697",
+                "url": "https://api.github.com/repos/yethee/tiktoken-php/zipball/e7ab1881470e4d4f10c27f2d451fb29732e9e3fa",
+                "reference": "e7ab1881470e4d4f10c27f2d451fb29732e9e3fa",
                 "shasum": ""
             },
             "require": {
@@ -18626,12 +18636,15 @@
                 "symfony/service-contracts": "^2.5 || ^3.0"
             },
             "require-dev": {
-                "doctrine/coding-standard": "^12.0",
+                "doctrine/coding-standard": "^13",
                 "mikey179/vfsstream": "^1.6.11",
                 "phpbench/phpbench": "^1.2",
-                "phpunit/phpunit": "^10.5.20",
-                "psalm/plugin-phpunit": "^0.19.0",
-                "vimeo/psalm": "5.25.0"
+                "phpunit/phpunit": "^10.5.45",
+                "psalm/plugin-phpunit": "^0.19.2",
+                "vimeo/psalm": "6.15.1"
+            },
+            "suggest": {
+                "ext-ffi": "To allow use LibEncoder"
             },
             "type": "library",
             "autoload": {
@@ -18654,10 +18667,10 @@
             ],
             "support": {
                 "issues": "https://github.com/yethee/tiktoken-php/issues",
-                "source": "https://github.com/yethee/tiktoken-php/tree/0.5.1"
+                "source": "https://github.com/yethee/tiktoken-php/tree/1.1.1"
             },
-            "time": "2024-07-17T10:09:02+00:00",
-            "published-time": "2024-07-17T10:11:07+00:00"
+            "time": "2026-03-10T19:45:30+00:00",
+            "published-time": "2026-03-10T20:15:58+00:00"
         }
     ],
     "packages-dev": [],
